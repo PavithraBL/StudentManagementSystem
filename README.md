@@ -64,4 +64,7 @@ This project allows users to manage student records through a simple menu-driven
 6. Run `Main.java`.
 
 
+Project Status: Completed.
+
+
 
